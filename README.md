@@ -37,6 +37,13 @@ NanoKVM Lite OS
 https://github.com/sipeed/NanoKVM/releases#release-v1.4.3
 
 
+## 3D モデル / 3D Model
+
+| | |
+| :---: | :---: |
+| ![3D-3](./images/3DModel_1.png) | ![3D-2](./images/3DModel_2.png) |
+
+
 ## 組み立て後 / Assembled
 
 | | | | |
