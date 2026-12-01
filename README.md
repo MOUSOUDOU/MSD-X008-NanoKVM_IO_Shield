@@ -10,13 +10,14 @@ NanoKVM LiteとATXマザーのPINを接続するためのボード
 
 | TOP | BOTTOM |
 | :---: | :---: |
-| ![TOP](./images/TOP.png) | ![BOTTOM](./images/BOTTOM.png) |
+| ![TOP](./images/2D_PCB_TOP_1.png) | ![BOTTOM](./images/2D_PCB_BOTTOM_1.png) |
+| ![TOP](./images/2D_PCB_TOP_2.png) | ![BOTTOM](./images/2D_PCB_BOTTOM_2.png) |
 
 ## 3Dビュー / 3D View
 
-| | | |
-| :---: | :---: | :---: |
-| ![3D-1](./images/3D-1.png) | ![3D-3](./images/3D-3.png) | ![3D-2](./images/3D-2.png) |
+| | |
+| :---: | :---: |
+| ![3D-3](./images/3D_PCB_NanoKVM-IO-Shield_3.png) | ![3D-2](./images/3D_PCB_NanoKVM-IO-Shield_2.png) |
 
 ## パーツリスト / Parts List
 
