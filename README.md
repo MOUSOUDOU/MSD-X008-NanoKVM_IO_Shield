@@ -21,19 +21,6 @@ NanoKVM LiteとATXマザーのPINを接続するためのボード
 
 ## パーツリスト / Parts List
 
-| No. | Quantity | Comment | Designator |
-| --- | --- | --- | --- |
-| 1 | 1 | 33uF | C-B1 |
-| 2 | 1 | 33uF | C-B2 |
-| 3 | 1 | 2.54-2*6P_JX | P1 |
-| 4 | 2 | 330Ω | R1,R2 |
-| 5 | 3 | TLP172GM | U1,U2,U3 |
-| 6 | 1 | 0.96インチ OLEDディスプレイモジュール (128x64 / SSD1306) | U5 |
-| 7 | 1 | TA48033S | U-B1 |
-| 8 | 1 | USB-A | USB-B1 |
-| 9 | 1 | NanoKVM Lite | X1,X-B1 |
-
-
 | No. | Quantity | Comment | Part Number | Manufacturer | Designator |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 1 | 電解コンデンサ (33uF, 50V, Φ5x11mm, スルーホール) |  | | C-B1 |
@@ -44,7 +31,7 @@ NanoKVM LiteとATXマザーのPINを接続するためのボード
 | 6 | 1 | OLEDディスプレイモジュール (0.96インチ, 128x64, SSD1306) |  | | U5 |
 | 7 | 1 | 三端子レギュレータ (5V入力, 3.3V出力, TO-220) | TA48033S | | U-B1 |
 | 8 | 1 | USB Type-A コネクタ (スルーホール) | USB-A | | USB-B1 |
-| 9 | 2 | KVMモジュール | NanoKVM Lite | Sipeed | X1,X-B1 |
+| 9 | 1 | KVMモジュール | NanoKVM Lite | Sipeed | X1 |
 
 
 NanoKVM Lite OS
