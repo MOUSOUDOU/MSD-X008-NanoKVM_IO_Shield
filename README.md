@@ -24,7 +24,7 @@ NanoKVM LiteとATXマザーのPINを接続するためのボード
 | No. | Quantity | Comment | Part Number | Manufacturer | Designator |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 1 | 電解コンデンサ (33uF, 50V, Φ5x11mm, スルーホール) |  | | C-B1 |
-| 2 | 1 | コンデンサ (33uF, スルーホール) | DCH331K22YR N6FK5G8 | | C-B2 |
+| 2 | 1 | コンデンサ (33uF, スルーホール) | | | C-B2 |
 | 3 | 1 | ピンヘッダ / ピンソケット (2.54mmピッチ, 2x6極) | | | P1 |
 | 4 | 2 | チップ抵抗 (330Ω, 3216/1206サイズ) | CRCW1206330RJNEAC | Vishay Dale | R1,R2 |
 | 5 | 3 | フォトリレー / フォトMOSリレー (4ピン SOP) | TLP172GM(TPL,E | TOSHIBA | U1,U2,U3 |
