@@ -33,6 +33,20 @@ NanoKVM LiteとATXマザーのPINを接続するためのボード
 | 8 | 1 | USB-A | USB-B1 |
 | 9 | 1 | NanoKVM Lite | X1,X-B1 |
 
+
+| No. | Quantity | Comment | Part Number | Manufacturer | Designator |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 電解コンデンサ (33uF, 50V, Φ5x11mm, スルーホール) |  | | C-B1 |
+| 2 | 1 | コンデンサ (33uF, スルーホール) | DCH331K22YR N6FK5G8 | | C-B2 |
+| 3 | 1 | ピンヘッダ / ピンソケット (2.54mmピッチ, 2x6極) | | | P1 |
+| 4 | 2 | チップ抵抗 (330Ω, 3216/1206サイズ) | CRCW1206330RJNEAC | Vishay Dale | R1,R2 |
+| 5 | 3 | フォトリレー / フォトMOSリレー (4ピン SOP) | TLP172GM(TPL,E | TOSHIBA | U1,U2,U3 |
+| 6 | 1 | OLEDディスプレイモジュール (0.96インチ, 128x64, SSD1306) |  | | U5 |
+| 7 | 1 | 三端子レギュレータ (5V入力, 3.3V出力, TO-220) | TA48033S | | U-B1 |
+| 8 | 1 | USB Type-A コネクタ (スルーホール) | USB-A | | USB-B1 |
+| 9 | 2 | KVMモジュール | NanoKVM Lite | Sipeed | X1,X-B1 |
+
+
 NanoKVM Lite OS
 https://github.com/sipeed/NanoKVM/releases#release-v1.4.3
 
